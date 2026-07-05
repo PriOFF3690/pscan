@@ -1,0 +1,24 @@
+# --- Virtual Environments ---
+venv/
+ENV/
+env/
+
+# --- Python Clutter & Caches ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Executable Build Outputs ---
+# Python build tools (like PyInstaller) output directories
+build/
+dist/
+
+# Specific binary extensions
+*.exe
+*.elf
+*.out
+*.bin
+
+# --- Installer Specification Files ---
+*.spec
